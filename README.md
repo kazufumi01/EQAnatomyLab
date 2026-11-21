@@ -4,14 +4,16 @@ by Johan Plus Kei — EQ の中身を「見て・聴いて・触って」学べ�
 
 ![EQ Anatomy Lab](docs/screenshot-main.png)
 
+🔗 **学習ラボ・解説ページ / Learning labs & articles：** [Learning labs（GitHub Pages）](https://kazufumi01.github.io/) ・ [目次・解説記事（Seesaa・日本語）](https://jpk.seesaa.net/article/521891797.html)
+
 ## ⬇️ ダウンロード（ベータ版）/ Download (Beta)
 
 **[最新版をダウンロード / Download latest](https://github.com/kazufumi01/EQAnatomyLab/releases/latest)** — 無料配布中 / Free download
 
 | | 手動インストール（おすすめ） | インストーラー |
 |---|---|---|
-| **Mac**（macOS 11+, Apple Silicon / Intel） | `EQAnatomyLab-x.x.x-mac.zip` | `EQAnatomyLab-x.x.x-mac.pkg` |
-| **Windows**（10 / 11, 64bit）⚠️未検証 | `EQAnatomyLab-x.x.x-win64.zip` | `EQAnatomyLab-x.x.x-win64.exe` |
+| **Mac**（macOS 11+, Apple Silicon / Intel） | [`EQAnatomyLab-0.1.0-mac.zip`](https://github.com/kazufumi01/EQAnatomyLab/releases/latest/download/EQAnatomyLab-0.1.0-mac.zip) | [`EQAnatomyLab-0.1.0-mac.pkg`](https://github.com/kazufumi01/EQAnatomyLab/releases/latest/download/EQAnatomyLab-0.1.0-mac.pkg) |
+| **Windows**（10 / 11, 64bit）⚠️未検証 | [`EQAnatomyLab-0.1.0-win64.zip`](https://github.com/kazufumi01/EQAnatomyLab/releases/latest/download/EQAnatomyLab-0.1.0-win64.zip) | [`EQAnatomyLab-0.1.0-win64.exe`](https://github.com/kazufumi01/EQAnatomyLab/releases/latest/download/EQAnatomyLab-0.1.0-win64.exe) |
 
 - インストール方法：**[INSTALL.md](INSTALL.md)**（日本語 / English）
 - ⚠️ **Windows 版は実機での動作確認ができていません**（自動ビルドで作成。VST3 と Standalone）。 / The Windows build is untested on real hardware.

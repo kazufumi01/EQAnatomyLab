@@ -10,10 +10,10 @@
 
 | ファイル | 内容 |
 |---|---|
-| `EQAnatomyLab-x.x.x-mac.zip` | Mac・手動インストール（おすすめ） |
-| `EQAnatomyLab-x.x.x-mac.pkg` | Mac・インストーラー（ターミナルを使いたくない人向け） |
-| `EQAnatomyLab-x.x.x-win64.zip` | Windows・手動インストール（未検証） |
-| `EQAnatomyLab-x.x.x-win64.exe` | Windows・インストーラー（未検証） |
+| [`EQAnatomyLab-0.1.0-mac.zip`](https://github.com/kazufumi01/EQAnatomyLab/releases/latest/download/EQAnatomyLab-0.1.0-mac.zip) | Mac・手動インストール（おすすめ） |
+| [`EQAnatomyLab-0.1.0-mac.pkg`](https://github.com/kazufumi01/EQAnatomyLab/releases/latest/download/EQAnatomyLab-0.1.0-mac.pkg) | Mac・インストーラー（ターミナルを使いたくない人向け） |
+| [`EQAnatomyLab-0.1.0-win64.zip`](https://github.com/kazufumi01/EQAnatomyLab/releases/latest/download/EQAnatomyLab-0.1.0-win64.zip) | Windows・手動インストール（未検証） |
+| [`EQAnatomyLab-0.1.0-win64.exe`](https://github.com/kazufumi01/EQAnatomyLab/releases/latest/download/EQAnatomyLab-0.1.0-win64.exe) | Windows・インストーラー（未検証） |
 
 ---
 
